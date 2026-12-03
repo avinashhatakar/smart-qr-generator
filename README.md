@@ -1,8 +1,8 @@
 # Smart QR Code Generator V1.1
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20QR%20Generator-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)]([https://avinashhatakar.github.io/smart-qr-generator/](https://avinashhatakar.github.io/smart-qr-generator/smart-qr-generator/?utm_source=chatgpt.com))
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20QR%20Generator-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://avinashhatakar.github.io/smart-qr-generator/smart-qr-generator/)
 
-**🌐 Live Website:** [Launch Smart QR Generator](https://avinashhatakar.github.io/smart-qr-generator/)
+**🌐 Live Website:** [Launch Smart QR Generator](https://avinashhatakar.github.io/smart-qr-generator/smart-qr-generator/)
 
 ![Version](https://img.shields.io/badge/Version-1.1-blue)
 ![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20PWA-green)
@@ -11,11 +11,11 @@
 ![Hosting](https://img.shields.io/badge/Hosting-GitHub%20Pages-black)
 ![Cost](https://img.shields.io/badge/Cost-Free-brightgreen)
 
-## Advanced Responsive QR Code Generator
+## About Smart QR Generator
 
-Smart QR Generator is a free, lightweight, responsive and privacy-focused web application for generating customized QR codes directly in the browser.
+Smart QR Generator is a free, modern, lightweight, responsive and privacy-focused web application designed to create customized QR codes directly in your browser.
 
-Designed for personal use, businesses, professionals, students and digital marketing.
+Developed for individuals, students, professionals, businesses and digital marketing.
 
 No registration, database, paid API or external QR generation service is required.
 
@@ -32,7 +32,7 @@ No registration, database, paid API or external QR generation service is require
 - Copy QR content
 - Light and dark themes
 - Mobile, tablet and desktop compatibility
-- Installable Progressive Web App
+- Installable Progressive Web App (PWA)
 - Offline QR generation
 - Local browser processing
 - No external CDN dependencies
@@ -41,27 +41,25 @@ No registration, database, paid API or external QR generation service is require
 
 | QR Type | Description |
 |---|---|
-| Website | Generate QR codes for website URLs |
-| Text | Convert plain text into QR codes |
-| WhatsApp | Open WhatsApp conversations |
+| Website URL | Open websites directly |
+| Plain Text | Share text information |
+| WhatsApp | Start WhatsApp conversations |
 | Wi-Fi | Share wireless network credentials |
-| Email | Generate email contact QR codes |
-| Phone | Generate telephone QR codes |
-| Contact | Share contact details using vCard |
-| UPI | Generate Indian UPI payment QR codes |
+| Email | Open email applications |
+| Phone | Make telephone calls |
+| Contact / vCard | Share contact information |
+| UPI Payment | Generate Indian UPI payment QR codes |
 
-## 🌍 International Country Code Support
-
-Version 1.1 introduces an offline country code selector for WhatsApp, Phone and Contact QR codes.
+## 🌍 International Country Codes
 
 - 245 country and territory options
 - India (+91) selected by default
 - Automatic country code insertion
-- Remember the last selected country
-- Support for explicit international numbers
+- Remember last selected country
+- International phone number format validation
 - Support for + and 00 international prefixes
-- International number format validation
-- Fully offline country code selection
+- Fully offline country code list
+- WhatsApp, Phone and Contact QR support
 
 ### Example
 
@@ -73,32 +71,29 @@ Generated WhatsApp URL:
 
 https://wa.me/917204040476
 
-Country selection does not require GPS or location permissions. Enter national significant digits without the domestic trunk prefix.
+Country selection does not require GPS or location permissions.
 
 ## 🎨 QR Customization
 
-| Option | Availability |
-|---|---|
-| Foreground colour | Supported |
-| Background colour | Supported |
-| Error correction Low | Supported |
-| Error correction Medium | Supported |
-| Error correction Quartile | Supported |
-| Error correction High | Supported |
-| PNG resolution selection | Supported |
-| PNG download | Supported |
-| SVG download | Supported |
+- Custom foreground colour
+- Custom background colour
+- Error correction levels: L, M, Q and H
+- Multiple PNG resolution options
+- PNG image export
+- SVG vector export
+- QR colour contrast validation
 
-## 📱 Responsive User Interface
+## 📱 Responsive Design
 
-- Modern and user-friendly design
-- Mobile-friendly layout
-- Tablet-friendly layout
-- Desktop compatibility
-- Responsive dropdown selection
-- Touch-friendly controls
-- Light and dark themes
-- Simple QR generation workflow
+The application is designed for:
+
+- Android smartphones
+- iPhones
+- Tablets
+- Laptops
+- Desktop computers
+
+Features include touch-friendly controls, responsive dropdown menus, modern layouts and light/dark themes.
 
 ## 🛠️ Technology Stack
 
@@ -111,37 +106,39 @@ Country selection does not require GPS or location permissions. Enter national s
 | LocalStorage | User preferences |
 | Service Worker | Offline functionality |
 | Web App Manifest | PWA installation |
-| GitHub Pages | Static website hosting |
+| GitHub Pages | Website hosting |
 
 ## 📂 Project Structure
 
 ```text
 smart-qr-generator/
-├── index.html
-├── style.css
-├── app.js
-├── qr.js
-├── manifest.json
-├── sw.js
-├── icon-192.png
-├── icon-512.png
-├── test.js
-├── LICENSE-QR.txt
-└── README.md
+├── README.md
+└── smart-qr-generator/
+    ├── index.html
+    ├── style.css
+    ├── app.js
+    ├── qr.js
+    ├── manifest.json
+    ├── sw.js
+    ├── icon-192.png
+    ├── icon-512.png
+    ├── test.js
+    ├── LICENSE-QR.txt
+    └── README.md
 ```
 
 ## 💻 XAMPP Installation
 
-1. Download or clone the repository.
-2. Extract the project files.
-3. Copy the smart-qr-generator folder into:
+1. Download the repository.
+2. Extract the downloaded ZIP.
+3. Copy the inner smart-qr-generator application folder into:
 
 ```text
 C:\xampp\htdocs\
 ```
 
 4. Start Apache using XAMPP Control Panel.
-5. Open the following URL:
+5. Open:
 
 ```text
 http://localhost/smart-qr-generator/
@@ -151,49 +148,48 @@ PHP and MySQL are not required.
 
 ## 🌐 GitHub Pages Deployment
 
-1. Create a public repository named smart-qr-generator.
-2. Upload all project files directly to the repository root.
-3. Open repository Settings.
-4. Select Pages.
-5. Select Deploy from a branch.
-6. Select main branch.
-7. Select /(root).
-8. Click Save.
-9. Wait for successful deployment.
+| Configuration | Value |
+|---|---|
+| Hosting | GitHub Pages |
+| Source | Deploy from a branch |
+| Branch | main |
+| Directory | /(root) |
+| Protocol | HTTPS |
+| Database | Not required |
 
-Expected website URL:
+**Application URL:**
 
-https://avinashhatakar.github.io/smart-qr-generator/
+https://avinashhatakar.github.io/smart-qr-generator/smart-qr-generator/
 
-## 📲 Install as Mobile Application
+## 📲 Install as an Application
 
 1. Open Smart QR Generator in a supported browser.
-2. Allow the application to finish loading and caching.
+2. Allow the application to load completely.
 3. Open the browser menu.
 4. Select Install App or Add to Home Screen, when available.
 5. Launch the application from your home screen.
 
-The application can generate QR codes offline after successful initial caching.
+Offline functionality becomes available after successful initial caching.
 
 ## 🔒 Security and Privacy
 
-- QR generation takes place locally in the browser.
-- No external QR generation API.
-- No required remote database.
-- No account registration.
-- No stored QR payload history.
-- Input format validation.
-- Local storage of user preferences.
-- HTTPS-compatible deployment.
-- No external CDN dependencies.
+- Local browser-based QR generation
+- No external QR generation API
+- No required remote database
+- No registration or login
+- No stored QR payload history
+- Input validation
+- Local storage of user preferences
+- HTTPS-compatible deployment
+- No external CDN dependencies
 
 QR codes are not encrypted. Anyone scanning a QR code can read its encoded information.
 
-Always verify payment details before completing UPI transactions.
+Always verify UPI payment details before completing a transaction.
 
-## 🧪 Software Testing
+## 🧪 Testing
 
-Run automated tests using Node.js:
+Run automated tests using Node.js from the application directory:
 
 ```bash
 node test.js
@@ -207,27 +203,25 @@ node --check qr.js
 node --check sw.js
 ```
 
-Automated tests cover payload construction and QR matrix structure. Physical QR scanning, mobile compatibility and PWA installation require additional testing.
+Physical QR scanning, mobile browser compatibility and PWA installation require additional verification.
 
 ## ⚠️ Known Limitations
 
-- Internet access is required for initial online loading and caching.
+- Initial online loading is required for offline caching.
 - Offline availability depends on browser cache retention.
-- Country selection does not automatically detect the user's location.
+- Country selection does not automatically detect location.
 - Phone number validation does not verify whether a number exists.
-- Domestic telephone prefixes must be handled correctly by the user.
-- Unicode interpretation may vary between QR scanners.
-- Higher error correction levels may reduce QR data capacity.
-- PNG dimensions may be rounded up to a whole QR module multiple.
-- UPI QR codes contain payment instructions, not payment confirmation.
-- Dynamic QR redirects and scan analytics are not currently supported.
+- Domestic telephone prefixes must be handled correctly.
+- Unicode interpretation may vary between scanners.
+- Dynamic QR codes and live scan analytics are not supported.
+- UPI QR codes provide payment instructions, not payment confirmation.
 
 ## 📋 Version History
 
 | Version | Description |
 |---|---|
-| V1.0 | Initial QR Generator release with eight QR types, customization, export and offline PWA |
-| V1.1 | International country code selector and automatic dialling code formatting |
+| V1.0 | Initial QR Generator release |
+| V1.1 | International country codes and automatic dialling code insertion |
 | V2.0 | Professional Edition — Planned |
 
 ## 🔮 Future Development Roadmap
@@ -240,14 +234,18 @@ Automated tests cover payload construction and QR matrix structure. Physical QR 
 - [ ] Image-based QR scanner
 - [ ] Bulk QR generation
 - [ ] PDF export
+- [ ] JPG and WebP export
 - [ ] ZIP export
 - [ ] Digital business cards
+- [ ] Google Maps QR
+- [ ] Google Review QR
+- [ ] Social media QR codes
 - [ ] QR history and favourites
-- [ ] Marathi and Hindi language support
-- [ ] Additional QR code types
-- [ ] Advanced security and readability verification
+- [ ] Marathi and Hindi languages
+- [ ] QR readability verification
+- [ ] Advanced security improvements
 
-## 📜 Third-Party License
+## 📜 License
 
 The application includes a locally bundled QR encoding engine from qrcode-terminal, based on Kazuhiko Arase's QRCode library.
 
@@ -260,11 +258,15 @@ See LICENSE-QR.txt for third-party licensing information.
 - Website: https://swapnapurtipaints.in
 - Email: support@swapnapurtipaints.in
 - GitHub: https://github.com/avinashhatakar
-- Repository: https://github.com/avinashhatakar/smart-qr-generator
 
-## 🐞 Bug Reports and Feature Requests
+## 🔗 Important Links
 
-[Report an Issue](https://github.com/avinashhatakar/smart-qr-generator/issues)
+- [Live Application](https://avinashhatakar.github.io/smart-qr-generator/smart-qr-generator/)
+- [Source Code](https://github.com/avinashhatakar/smart-qr-generator)
+- [Report a Bug](https://github.com/avinashhatakar/smart-qr-generator/issues)
+- [Project Wiki](https://github.com/avinashhatakar/smart-qr-generator/wiki)
+- [Releases](https://github.com/avinashhatakar/smart-qr-generator/releases)
+- [Smart Calculator](https://avinashhatakar.github.io/smart-calculator/smart-calculator-v2.2/)
 
 ## ⭐ Support the Project
 
