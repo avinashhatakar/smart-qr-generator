@@ -1,6 +1,6 @@
 # Smart QR Code Generator V1.1
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20QR%20Generator-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://avinashhatakar.github.io/smart-qr-generator/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20QR%20Generator-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)]([https://avinashhatakar.github.io/smart-qr-generator/](https://avinashhatakar.github.io/smart-qr-generator/smart-qr-generator/?utm_source=chatgpt.com))
 
 **🌐 Live Website:** [Launch Smart QR Generator](https://avinashhatakar.github.io/smart-qr-generator/)
 
